@@ -1,6 +1,13 @@
 language: node_js
+dist: focal
+cache: false
 node_js:
+  - "22"
   - 8
   - 10
   - 12
   - 14
+install:
+  - npm install
+script:
+  - node node_modules/tape/bin/tape test/index.js
